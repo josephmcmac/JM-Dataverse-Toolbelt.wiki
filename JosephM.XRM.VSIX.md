@@ -1,5 +1,5 @@
-#JosephM.XRM.VSTO  
-This VSTO Plugin contains these extentions to Visual Studio  
+#JosephM.XRM.VSIX  
+This VSIX Plugin contains these extentions to Visual Studio  
 * A Solution Template And Item Templates For Plugins, JavaScript and Test Scripts  
 * Deploy Web Resources And Plugins In Visual Studio IDE  
 * Generate C# Constants In Visual Studio IDE  
