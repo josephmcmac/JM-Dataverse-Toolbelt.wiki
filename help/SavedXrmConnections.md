@@ -8,8 +8,8 @@ To access the saved connections click 'Saved XRM Connections' in the Settings dr
 
 Note a changes to the connectinos will not be committed until you click Next in the grid view  
 
-Details for adding the connection are accessible at [ConnectToCRMForm](Connect To CRM)  
+Details for adding the connection are accessible at [Connect To CRM](ConnectToCRMForm)  
 
 
-[[/images/savedxrmconnections.png|Saved Xrm Connections]]
+[[/images/savedxrmconnectionsgrid.png|Saved Xrm Connections]]
 
