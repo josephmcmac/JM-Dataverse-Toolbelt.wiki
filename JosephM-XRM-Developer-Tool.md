@@ -1,6 +1,6 @@
 #JosephM XRM Developer Tool  
 This Windows Desktop Application contains features for Dynamics CRM developers and customisers including
-* [Importing Customisations In Excel Spreadsheet Into CRM](ConnectToCRMForm)   
+* [Importing Customisations In Excel Spreadsheet Into CRM](CustomisationImporter)   
 * Exporting Customisations Into CSV Files  
 * Exporting/Importing/Migrating Solutions And Data  
 * C# and JavaScript Code Generation For CRM Customisations  
