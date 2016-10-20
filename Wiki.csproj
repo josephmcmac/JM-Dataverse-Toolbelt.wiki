@@ -43,8 +43,11 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="help\CrmInstanceComparison.md" />
     <None Include="help\ConnectToCrm.md" />
     <None Include="help\ConnectToCrmForm.md" />
+    <None Include="help\CodeGeneration.md" />
+    <None Include="help\CustomisationExport.md" />
     <None Include="help\SolutionImportExport.md" />
     <None Include="help\DataImportExport.md" />
     <None Include="help\CustomisationImporter.md" />
