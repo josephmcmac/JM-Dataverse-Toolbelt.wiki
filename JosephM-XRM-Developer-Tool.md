@@ -7,6 +7,6 @@ This Windows Desktop Application contains features for Dynamics CRM developers a
 * [C# and JavaScript Code Generation For CRM Customisations](CodeGeneration)  
 * [Comparing Differences In Customisations Between CRM Instances](CrmInstanceComparison)  
 
-Connections to CRM instances may be created and saved in the Settings -> Saved XRM Connections menu option (ensure to click next to commit the changes to the connections list)
+Connections to CRM instances may be created and saved in the Settings -> [Saved XRM Connections](SavedXrmConnections) menu option (ensure to click next to commit the changes to the connections list)
 
 All the features are accessed via buttons at the top of the application then proceeding through the dialog
