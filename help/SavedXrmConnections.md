@@ -6,7 +6,7 @@ To access the saved connections click 'Saved XRM Connections' in the Settings dr
 * To remove a connection click the X icon beside the connection to delete  
 * To activate a saved connection check it's tickbox in the Active column and click the Next button  
 
-Note a changes to the connectinos will not be committed until you click Next in the grid view  
+Note changes to the connections will not be committed until you click Next in the grid view  
 
 Details for adding the connection are accessible at [Connect To CRM](ConnectToCRMForm)  
 
