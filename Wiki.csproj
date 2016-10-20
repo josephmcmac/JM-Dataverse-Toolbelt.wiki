@@ -45,6 +45,8 @@
   <ItemGroup>
     <None Include="help\ConnectToCrm.md" />
     <None Include="help\ConnectToCrmForm.md" />
+    <None Include="help\SolutionImportExport.md" />
+    <None Include="help\DataImportExport.md" />
     <None Include="help\CustomisationImporter.md" />
     <None Include="help\SavedXrmConnections.md" />
     <None Include="Home.md" />
