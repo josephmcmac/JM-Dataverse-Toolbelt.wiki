@@ -3,7 +3,7 @@ This Windows Desktop Application contains features for Dynamics CRM developers a
 * [Importing Customisations In Excel Spreadsheet Into CRM](CustomisationImporter)   
 * [Exporting Customisations Into CSV Files](CustomisationExport)  
 * [Exporting/Importing/Migrating Data](DataImportExport)  
-* [Exporting/Importing/Migrating Solutions And Data](SolutionImportExport)  
+* [Solution Deployment](SolutionImportExport)  
 * [C# and JavaScript Code Generation For CRM Customisations](CodeGeneration)  
 * [Comparing Differences In Customisations Between CRM Instances](CrmInstanceComparison)  
 
