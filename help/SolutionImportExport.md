@@ -1,11 +1,17 @@
 These features are designed to simply deploying solutions between environments with the option to include data along with the CRM solution  
 Click Solution Deployment on the main menu and select the appropriate Import Export Task Type in the form  
- 
+
+##[Create Deployment Package](#createpackage)
+##[Deploy Package](#deploypackage)
 ##[Export Solutions](#exportsolutions)
 ##[Import Solutions](#importsolutions)
 ##[Migrate Solutions](#migratesolutions)
-##[Create Deployment Package](#createpackage)
-##[Deploy Package](#deploypackage)
+
+## <a name="createpackage"></a>Create Deployment Package
+This feature exports a solution zip and optionally data in xml files into a folder on disk
+
+## <a name="deploypackage"></a>Deploy Package
+This feature imports a package created using the 'Create Deployment Package' feature into a target environment
 
 ## <a name="exportsolutions"></a>Export Solutions
 This feature is designed simply to allow exporting solutions from one or more CRM instances in managed or unmanaged states  
@@ -22,9 +28,3 @@ This feature is designed for migrating solutions from source to target environme
 Note environments must be saved as a Saved XRM Connection to be selected as one the migration sources or the target  
 To add a source solution add a row to the Solution Migrations grid, select the connection, then select the solution  
 To add data to the solution migration click to edit the Solution Migration row and add to the Data To Export grid  
-
-## <a name="createpackage"></a>Create Deployment Package
-This feature exports a solution zip and optionally data in xml files into a folder on disk
-
-## <a name="deploypackage"></a>Deploy Package
-This feature imports a package created using the 'Create Deployment Package' feature into a target environment
