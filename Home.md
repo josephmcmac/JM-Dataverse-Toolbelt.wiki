@@ -1,5 +1,8 @@
 Welcome to the XRM-Developer-Tool wiki!
 
-Details of the Visual Studio Extention are at [VSIX](JosephM.XRM.VSIX)
+Details in this wiki have mostly become out of date. More recently I have written several articles in this blog which details features in this repository
+https://josephmcmac.wordpress.com
 
-Details of the JosephM-XRM-Developer-Tool are at [JosephM-XRM-Developer-Tool](JosephM-XRM-Developer-Tool)
+These post categories are specifically for the app and visual studio extension
+https://josephmcmac.wordpress.com/category/josephm-dynamics-365-dev-app/
+https://josephmcmac.wordpress.com/category/josephm-xrm-vsix/
