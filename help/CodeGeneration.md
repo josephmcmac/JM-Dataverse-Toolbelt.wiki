@@ -1,2 +1,0 @@
-This feature generates files containing code constants for CRM customisations  
-The C# generation is the most thourough generating constants for entities, fields, option sets, relationships and actions  
